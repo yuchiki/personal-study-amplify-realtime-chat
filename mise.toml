@@ -1,4 +1,6 @@
 [tools]
+amplify = "latest"
+aws-amplify = "latest"
 node = "latest"
 "npm:aws-amplify" = "latest"
 "npm:vite" = "latest"

@@ -3,10 +3,47 @@ import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
 
+import { Authenticator } from '@aws-amplify/ui-react'
+
+
+import {InvokeCommand, LambdaClient} from '@aws-sdk/client-lambda'
+import { fetchAuthSession } from '@aws-amplify/auth';
+
+import outputs from '../amplify_outputs.json'
+
 function App() {
   const [count, setCount] = useState(0)
+  const [text, setText] = useState('')
+
+  async function invokeHelloWorld() {
+
+      const {credentials} = await fetchAuthSession()
+
+      const awsRegion = outputs.auth.aws_region
+      const functionName = outputs.custom.helloWorldFunctionName
+
+      const lambda = new LambdaClient({credentials: credentials, region: awsRegion})
+      const command = new InvokeCommand({
+        FunctionName: functionName,
+      })
+
+      const apiResponse = await lambda.send(command)
+
+
+      console.log('apiResponse', apiResponse)
+    if (apiResponse.Payload) {
+      const payload = JSON.parse(new TextDecoder().decode(apiResponse.Payload))
+      console.log('payload', payload)
+      setText(payload.message)
+    }
+
+  }
+
+
 
   return (
+    <Authenticator>
+      {({ signOut, user }) => (
     <>
       <div>
         <a href="https://vite.dev" target="_blank">
@@ -28,7 +65,12 @@ function App() {
       <p className="read-the-docs">
         Click on the Vite and React logos to learn more
       </p>
+      <button onClick={invokeHelloWorld}>invokeHelloWorld</button>
+      <div>{text}</div>
+      <button onClick={signOut}>Sign out</button>
     </>
+      )}
+      </Authenticator>
   )
 }
 

@@ -1,0 +1,62 @@
+{
+  "version": "48.0.0",
+  "files": {
+    "d30540838082270f0103f7c244ce364d8cadb7124e1413737e8c83ab4443d1f9": {
+      "displayName": "function/hello-world-lambda/Code",
+      "source": {
+        "path": "asset.d30540838082270f0103f7c244ce364d8cadb7124e1413737e8c83ab4443d1f9",
+        "packaging": "zip"
+      },
+      "destinations": {
+        "current_account-current_region-a10eb4a2": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "d30540838082270f0103f7c244ce364d8cadb7124e1413737e8c83ab4443d1f9.zip",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "512e9dc8f8c855909a5c4cfc85fa6d65021d9d538bfb4600c2f59590d1dd2f01": {
+      "displayName": "auth Nested Stack Template",
+      "source": {
+        "path": "amplifypersonalstudyamplifyrealtimechatyuchikisandbox84c60fd9f0auth4E4871F3.nested.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-17fdbae2": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "512e9dc8f8c855909a5c4cfc85fa6d65021d9d538bfb4600c2f59590d1dd2f01.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "63062fdc892896af8983c51c3663488cf73f9f0e8b13abd3d89bb1a7cabdb565": {
+      "displayName": "function Nested Stack Template",
+      "source": {
+        "path": "amplifypersonalstudyamplifyrealtimechatyuchikisandbox84c60fd9f0function6D904571.nested.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-95ba8e53": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "63062fdc892896af8983c51c3663488cf73f9f0e8b13abd3d89bb1a7cabdb565.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    },
+    "d9daa88ca789161e4fe430ceb63e97fef40eff9df1320a1e85743fd9eb10d4a6": {
+      "displayName": "amplify-personalstudyamplifyrealtimechat-yuchiki-sandbox-84c60fd9f0 Template",
+      "source": {
+        "path": "amplify-personalstudyamplifyrealtimechat-yuchiki-sandbox-84c60fd9f0.template.json",
+        "packaging": "file"
+      },
+      "destinations": {
+        "current_account-current_region-eabbc6de": {
+          "bucketName": "cdk-hnb659fds-assets-${AWS::AccountId}-${AWS::Region}",
+          "objectKey": "d9daa88ca789161e4fe430ceb63e97fef40eff9df1320a1e85743fd9eb10d4a6.json",
+          "assumeRoleArn": "arn:${AWS::Partition}:iam::${AWS::AccountId}:role/cdk-hnb659fds-file-publishing-role-${AWS::AccountId}-${AWS::Region}"
+        }
+      }
+    }
+  },
+  "dockerImages": {}
+}
